@@ -1,4 +1,4 @@
-# [PROJECT NAME]
+# Marcy Help-Exchange
 
 [One sentence: what this project does and who it's for.]
 
